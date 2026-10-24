@@ -1,24 +1,28 @@
-<!-- Task Management System A simple Task Management System 
-built with PHP, MySQL, and XAMPP that allows users (admin and employees) to manage tasks, assign roles, 
-track task progress, and receive notifications -->
-<!-- Features:
-User Role Management: Supports two roles - Admin and Employee.
-Task Management: Create, update, delete, and view tasks.
-Task Categorization: Filter tasks by status, and due date.
-Authentication and Authorization: Secure login system with role-based access control.
-Notifications: Notify users of assigned tasks and important updates.
-Task Filtering: Filter tasks by priority, status, deadline.
-Task Deadlines: Track due dates and overdue tasks. -->
+# Our Tasks
 
-<!-- Requirements:
-XAMPP (PHP, MySQL, Apache)
+A PHP and MySQL task-management application with administrative and employee workflows.
 
-Login Credentials:
+## Features represented in the source
 
-Default Admin User:
-Username: admin
-Password: 123
+- User and task management
+- Create, edit, and delete task workflows
+- Employee task views
+- Profile and notification pages
+- Database connection through PHP
 
-Default Employee User:
-Username: ali
-Password: 123                            -->
+## Local setup
+
+1. Install XAMPP and start Apache and MySQL.
+2. Copy the repository into the XAMPP `htdocs` directory.
+3. Create the database schema required by the PHP pages. No database export is currently included in this repository.
+4. Configure the database connection for your local environment.
+5. Open the project through `http://localhost/<folder-name>/`.
+
+## Security and reproducibility
+
+- Do not deploy with default or weak credentials.
+- Keep local database credentials out of version control.
+- Review authentication, authorization, SQL handling, and error reporting before using real data.
+- A clean setup and test procedure should be documented once the database schema and application behavior have been verified.
+
+This is a portfolio/demo application; no production deployment is implied.
